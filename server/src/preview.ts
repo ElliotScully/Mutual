@@ -76,7 +76,7 @@ export const llmsTxt = (origin: string) => `# Mutual
 > Mutual is a free, open-source group scheduling tool and a When2Meet alternative. Create an event, share the link, and everyone paints the times they are free. The group view shows a live heatmap and a ranked list of the best meeting times. No accounts or sign-up needed.
 
 - Website: ${origin}/
-- Source code (self-hostable, Docker + SQLite): https://github.com/DarkEden-coding/Mutual
+- Source code (self-hostable, Docker + SQLite): https://github.com/ElliotScully/Mutual
 
 ## Features
 
