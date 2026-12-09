@@ -16,7 +16,7 @@ export function Layout() {
           </Link>
           <div className="m-header-actions">
             {pathname === '/' && (
-              <a className="m-button is-ghost is-small" href="https://github.com/DarkEden-coding/Mutual" target="_blank" rel="noopener noreferrer">
+              <a className="m-button is-ghost is-small" href="https://github.com/ElliotScully/Mutual" target="_blank" rel="noopener noreferrer">
                 <IconGitHub />
                 <span>GitHub</span>
               </a>

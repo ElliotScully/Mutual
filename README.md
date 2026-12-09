@@ -48,7 +48,7 @@ The full product and API contract lives in [`SPEC.md`](SPEC.md).
 Requirements: Node.js 22 or newer.
 
 ```sh
-git clone https://github.com/DarkEden-coding/Mutual.git
+git clone https://github.com/ElliotScully/Mutual.git
 cd Mutual
 npm run install:all
 npm run dev
@@ -77,7 +77,7 @@ For server-only checks, use `npm --prefix server run build` and `npm --prefix se
 Requires Docker Compose v2.24.0 or newer (for the optional `env_file`).
 
 ```sh
-git clone https://github.com/DarkEden-coding/Mutual.git
+git clone https://github.com/ElliotScully/Mutual.git
 cd Mutual
 cp .env.example .env
 # Edit .env. Set TUNNEL_TOKEN only if you use the tunnel profile.
